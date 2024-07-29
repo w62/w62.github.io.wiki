@@ -17,7 +17,7 @@ This wiki serves as some sorts of non-sense doodles of various stuffs.
 bash PS1
 export PS1='\[\033[1;34m\]\n\D{}\n[VM \u@\H:$(pwd)]\n:P > \[\033[00m\]'
 
-export PS1='\[\033[1;34m\]\n\D{%d-%m-%Y %H:%M:%S %Z} 👉 # 👈  🫵 \l \n[VM \u@\H:$(pwd)]\n:P > \[\033[00m\]'
+export PS1='\[\033[1;34m\]\n\D{%d-%m-%Y %H:%M:%S %Z} \n[VM \u@\H:$(pwd)]\n:P > \[\033[00m\]'
 
 zsh PS1
 export PS1=$'\n%n@%m %T %D{%H:%M %a %d-%b-%Y %Z} %d\n> '
