@@ -27,6 +27,12 @@ A: Remove YYLTYPE yylloc; in scripts/dtc/dtc-lexer.l
 extern bool treesource_error;
 ```
 
+```
+Error:
+make[1]: *** [/home/utkarsh/Desktop/linux/Makefile:1919: .] Error 2
+make: *** [Makefile:240: __sub-make] Error 2
+```
+https://forum.linuxfoundation.org/discussion/865005/facing-error-in-building-the-kernel
 ### Getting a default config
 
 ```
